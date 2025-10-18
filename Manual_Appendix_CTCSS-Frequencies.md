@@ -1,4 +1,4 @@
-<p style="line-height: 16px; margin-bottom: 0.21cm; background: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; margin-top: 0.21cm; break-after: avoid;"><font size="3" style="font-size: 12pt;"><i>Table : CTCSS Frequencies</i></font></p>
+# Appendix: CTCSS Frequencies
 
 Num | Freq | Num | Freq | Num | Freq | Num | Freq | Num | Freq
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -13,14 +13,4 @@ Num | Freq | Num | Freq | Num | Freq | Num | Freq | Num | Freq
 009 | 88.5Hz | 019 | 123.0Hz | 029 | 165.5Hz | 039 | 196.6Hz | 049 | 250.3Hz
 010 | 91.5Hz | 020 | 127.3Hz | 030 | 167.9Hz | 040 | 199.5Hz | 050 | 254.1Hz
 
-creator: [Rod](https://github.com/Greydesk)
-<p style="line-height: 18.4px; margin-bottom: 0.25cm; background: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><br><br></p>
-
-
-* [Manual_DE](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Manual_DE)
-* [Manual_EN](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Manual_EN)
-  * [Manual_Appendix_CTCSS-Frequencies](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_CTCSS-Frequencies)
-  * [Manual_Appendix_DCS-Codes](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_DCS-Codes)
-  * [Manual_Appendix_Voice-Inversion-Frequencies](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_Voice-Inversion-Frequencies)
-* [Manual_IT](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Manual_IT)
-* [Manuals_Auto-Translated](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Auto%E2%80%90Translated)
+Creator: [Rod](https://github.com/Greydesk)
