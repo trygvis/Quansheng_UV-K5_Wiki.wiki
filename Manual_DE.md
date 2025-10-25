@@ -168,7 +168,6 @@ Benutzerhandbuch | 1
 ## 5. Radio Diagram
 ![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ef99a158-7e42-49bc-9005-cb640839b77a)
 
-***
 ## LCD-Display
 ![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/2755d97a-79cf-4f9c-a0a8-3cee678c9fb9)
 
